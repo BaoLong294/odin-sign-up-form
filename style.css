@@ -79,6 +79,46 @@ body {
   flex: 1;
 }
 
+form h2 {
+  font-size: 18px;
+  padding-left: 25px;
+}
+
+form .form-wrapper {
+  padding-left: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+form .form-row {
+  display: flex;
+  gap: 50px;
+  padding-bottom: 25px;
+}
+
+form label {
+  font-size: 12px;
+}
+
+form input {
+  display: block;
+  width: 250px;
+  padding: 6px;
+  border: 1px solid #e5e7eb;
+  border-radius: 3px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus {
+  border-color: #4f46e5;
+  box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.4);
+}
+
+#password:invalid,
+#password-confirm:invalid {
+  border-color: red;
+}
+
 .login-section {
   flex: 1;
 }
