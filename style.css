@@ -21,6 +21,8 @@ body {
   display: flex;
   flex-direction: column;
   background-image: url("./background-img.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 .logo-section {
@@ -85,6 +87,7 @@ form h2 {
 }
 
 form .form-wrapper {
+  background-color: white;
   padding-left: 25px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
@@ -119,6 +122,42 @@ form input:focus {
   border-color: red;
 }
 
+.action-row {
+  padding: 25px;
+}
+
+.action-row button {
+  background-color: #596d48;
+  color: white;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.action-row button:hover {
+  background-color: #4a5b3d;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.action-row button:active {
+  background-color: #3c4b33;
+  transform: translateY(2px);
+}
+
 .login-section {
   flex: 1;
+}
+
+.login-section p {
+  padding-left: 25px;
+  margin-top: 0;
+  font-size: 14px;
+}
+
+.login-section a {
+  text-decoration: none;
+  color: #3c4b33;
+  font-weight: 600;
 }
